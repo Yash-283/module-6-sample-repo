@@ -1,41 +1,8 @@
-# Sample Project
+## Enterprise Usage Policy
 
-## Overview
-
-This project is a Python-based application designed to demonstrate advanced GitHub workflows and best practices.
-
-## Installation
-
-1. Clone the repository:
-    ```bash
-    git clone https://github.com/your-username/sample-project.git
-    ```
-2. Navigate to the project directory:
-    ```bash
-    cd sample-project
-    ```
-3. (Optional) Create and activate a virtual environment:
-    ```bash
-    python -m venv venv
-    source venv/bin/activate  # On Windows: venv\Scripts\activate
-    ```
-4. Install dependencies:
-    ```bash
-    pip install -r requirements.txt
-    ```
-
-## Usage
-
-To run the project, execute:
-```bash
-python main.py
-```
-Refer to the documentation for additional commands and configuration options.
-
-## Enterprise Compliance Notes
-
-- Ensure all dependencies comply with your organization's security and licensing policies.
-- Review and follow internal guidelines for code contributions and repository management.
-- Sensitive data should not be committed to the repository.
-- For further compliance information, contact your enterprise security team.
+- **Telemetry Endpoints:** Only designated enterprise security or compliance leads may approve telemetry endpoints. All telemetry integrations must be reviewed and documented.
+- **PII Handling:** Do not log or transmit personally identifiable information (PII). If PII is unavoidable, apply redaction or cryptographic hashing before storage or transmission.
+- **Exception Requests:** To request exceptions to these policies, submit a formal request to your enterprise security team with justification and mitigation steps.
+- **Automated Scanning:** All code must pass automated static analysis and software composition analysis (SCA) scans before merging to main branches.
+- **Retention and Logging:** Logs must not retain sensitive data and should follow your organization's retention policies. Access to logs must be restricted and auditable.
 
